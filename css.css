@@ -1,0 +1,125 @@
+ :root{
+    --main-color:#71ac3f;
+}
+* {
+  box-sizing: border-box;
+  font-family: 'Cairo', sans-serif;
+}
+div{
+    position: relative;
+}
+img{
+    width: 100%;
+    margin: auto;
+}
+h1{
+    color: var(--main-color);
+
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top:350px;
+    font-size: 45px;
+    font-weight: bold;
+    
+}
+.owner{
+    top: 641px;
+    font-size: 18px;
+    color: unset;
+}
+.id{
+    color: unset;
+    font-size: 18px;
+    top: 748px;
+}.kind{
+    color: unset;
+    font-size: 18px;
+    top: 852px;
+
+}
+.kind2{
+    color: unset;
+    font-size: 18px;
+    top: 955px;
+
+}
+h2{
+    
+
+    position: absolute;
+    left: 78%;
+    transform: translateX(-50%);
+    top: 510px;
+    font-size: 20px;
+    font-weight: bold;
+}
+.amanah{
+    top: 1105px;
+    left: 71%;
+    font-size: 16px;
+
+}
+.area{
+top: 1105px;
+    left: 29%;
+    font-size: 16px;
+
+}
+.area-small{
+    top: 1205px;
+    left: 72%;
+    font-size: 16px;
+}
+.street{
+    top: 1205px;
+    left: 28%;
+    font-size: 16px;
+}
+.size{
+    top: 1346px;
+    font-weight: unset;
+    left: 77%;
+}
+.size2{
+    left: 73%;
+}
+.text{
+
+    color: rgb(204 60 44);
+    font-size: 13px;
+    top: 1400px;
+    text-align: right;
+}
+.sign{
+    top: 1350px;
+    left: 32%;
+    font-size: 16px;
+    font-weight: normal;
+}
+.code{
+    left: 20%;
+}
+.sign2{
+    top: 1400px;
+    left: 32%;
+    font-size: 16px;
+    font-weight: normal;
+}
+.code2{
+    left: 20%;
+}
+.logo{
+    top: 1305px;
+    left: 50%;
+    width: 126px;
+}
+.best{
+    top: 50px;
+}
+.end{
+    
+    color: rgb(204 60 44);
+    left: 22%;
+    font-size: 18px;
+}
